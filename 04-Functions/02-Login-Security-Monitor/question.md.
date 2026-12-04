@@ -1,0 +1,23 @@
+# Problem 02: Login Security Monitoring System
+
+## Problem Statement
+
+A cybersecurity application monitors login attempts to identify suspicious access. Write a C++ program that accepts a user's login attempts and determines whether the account should be temporarily locked.
+
+## Requirements
+
+1. Create a function `inputAttempts()` to input the number of login attempts.
+2. Create a function `checkLoginStatus()` that accepts the number of attempts and returns:
+   - `1` if the account should be locked (5 or more failed attempts).
+   - `0` otherwise.
+3. Create a function `displayStatus()` that displays the appropriate account status.
+4. Use a loop to allow the program to check multiple users.
+5. Display the total number of users whose accounts should be locked.
+
+## Concepts Practiced
+
+- Functions
+- Parameters and return values
+- If-else statements
+- For loops
+- Counter variables
